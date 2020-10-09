@@ -10,9 +10,8 @@ Next Wednesday /Thursday we can hand in foundation draft to Supervisor for initi
 Supervisor says that from previous experience this project can be kind of challenging, of course depending on the individuals.
 Supervisor doesn’t think we will get review of our running code, but definitely the report.
 
-If we have questions, send questions up until next Wednesday afternoon
 
-**Referat af gruppemøde 9/10 2020**
+# Referat af gruppemøde 9/10 2020
 
 * 	Aftalt at afholde gruppemøde onsdag også fra 12-14
 * 	Vi skal sørge for at få sendt en agenda til Ying hver onsdag før klokken 12

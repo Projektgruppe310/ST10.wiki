@@ -1,3 +1,5 @@
+Page for recap of supervisor meetings, organized with newest recaps first
+
 # Supervisor meeting 9/10 2020
 
 * 	Aftalt at afholde gruppemøde onsdag også fra 12-14

@@ -11,7 +11,7 @@ Supervisor says that from previous experience this project can be kind of challe
 Supervisor doesn’t think we will get review of our running code, but definitely the report.
 
 
-# Referat af gruppemøde 9/10 2020
+# Supervisor meeting 9/10 2020
 
 * 	Aftalt at afholde gruppemøde onsdag også fra 12-14
 * 	Vi skal sørge for at få sendt en agenda til Ying hver onsdag før klokken 12
